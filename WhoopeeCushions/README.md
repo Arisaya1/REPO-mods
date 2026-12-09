@@ -9,6 +9,6 @@ Install on every player's machine (the host decides the layout). Config:
 
 ## Source code
 
-The full source is public at https://github.com/Arisaya1/REPO-WhoopeeCushions, so you can check exactly what this mod does.
+The full source is public at https://github.com/Arisaya1/REPO-mods/tree/main/WhoopeeCushions, so you can check exactly what this mod does.
 
 This mod was made with the assistance of AI.

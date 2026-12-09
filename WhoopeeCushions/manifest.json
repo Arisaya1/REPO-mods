@@ -1,7 +1,7 @@
 {
   "name": "WhoopeeCushions",
   "version_number": "1.0.0",
-  "website_url": "https://github.com/Arisaya1/REPO-WhoopeeCushions",
+  "website_url": "https://github.com/Arisaya1/REPO-mods/tree/main/WhoopeeCushions",
   "description": "Whoopee cushions hidden on the floor. Step on one and every enemy (and the Clapper) comes to the noise. Source on GitHub. Made with the assistance of AI.",
   "dependencies": [
     "BepInEx-BepInExPack-5.4.2305"

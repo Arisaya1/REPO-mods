@@ -1,7 +1,7 @@
 {
   "name": "YeahOkay",
   "version_number": "1.0.0",
-  "website_url": "https://github.com/Arisaya1/REPO-YeahOkay",
+  "website_url": "https://github.com/Arisaya1/REPO-mods/tree/main/YeahOkay",
   "description": "A really small guy wanders each level. Once he finds you he follows you for the rest of the level saying yeah, okay. Source on GitHub. Made with the assistance of AI.",
   "dependencies": [
     "BepInEx-BepInExPack-5.4.2305"

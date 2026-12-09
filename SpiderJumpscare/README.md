@@ -8,6 +8,6 @@ Config: `BepInEx/config/com.owner.spiderjumpscare.cfg`. Press F10 in a level to 
 
 ## Source code
 
-The full source is public at https://github.com/Arisaya1/REPO-SpiderJumpscare, so you can check exactly what this mod does.
+The full source is public at https://github.com/Arisaya1/REPO-mods/tree/main/SpiderJumpscare, so you can check exactly what this mod does.
 
 This mod was made with the assistance of AI.

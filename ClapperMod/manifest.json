@@ -1,7 +1,7 @@
 {
   "name": "Clapper",
   "version_number": "1.0.0",
-  "website_url": "https://github.com/Arisaya1/REPO-Clapper",
+  "website_url": "https://github.com/Arisaya1/REPO-mods/tree/main/ClapperMod",
   "description": "Adds The Clapper. It snatches a player, drags them across the level, stops in a corner and plays a sound. It only vanishes when another player looks at it. Source on GitHub. Made with the assistance of AI.",
   "dependencies": [
     "BepInEx-BepInExPack-5.4.2305"

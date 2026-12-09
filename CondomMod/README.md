@@ -20,6 +20,6 @@ Built on the vanilla Animal enemy; no asset bundle. Every player needs the mod.
 
 ## Source code
 
-The full source is public at https://github.com/Arisaya1/REPO-Condom, so you can check exactly what this mod does.
+The full source is public at https://github.com/Arisaya1/REPO-mods/tree/main/CondomMod, so you can check exactly what this mod does.
 
 This mod was made with the assistance of AI.
