@@ -1,6 +1,6 @@
 {
   "name": "MattMod",
-  "version_number": "1.0.0",
+  "version_number": "1.0.1",
   "website_url": "https://github.com/Arisaya1/REPO-mods/tree/main/MattMod",
   "description": "Adds Matt with a baseball bat to R.E.P.O. Hear 'Nice shot!', hide within 3 seconds, or become an invincible ricocheting human pinball dealing exponential momentum damage to enemies and teammates.",
   "dependencies": [

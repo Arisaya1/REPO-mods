@@ -41,6 +41,7 @@
     <Content Include="matt_bat.png" CopyToOutputDirectory="PreserveNewest" CopyToPluginOutputDirectory="Always" />
     <None Include="manifest.json" CopyToPluginOutputDirectory="PreserveNewest" />
     <None Include="README.md" CopyToPluginOutputDirectory="PreserveNewest" />
+    <None Include="CHANGELOG.md" CopyToPluginOutputDirectory="PreserveNewest" />
     <None Include="icon.png" CopyToPluginOutputDirectory="PreserveNewest" />
     <None Update="Directory.Repo.props" CopyToPluginOutputDirectory="Never" />
   </ItemGroup>

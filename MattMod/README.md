@@ -14,3 +14,8 @@ Generated at `BepInEx/config/com.mattmod.repo.cfg` after first launch. All timin
 
 ## Multiplayer
 All players in a lobby must have `MattMod` installed.
+
+## Changelog
+See [CHANGELOG.md](CHANGELOG.md).
+
+Source: [github.com/Arisaya1/REPO-mods](https://github.com/Arisaya1/REPO-mods/tree/main/MattMod). Made with the assistance of AI.

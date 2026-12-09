@@ -12,7 +12,7 @@ namespace MattMod
     {
         public const string PluginGuid = "com.mattmod.repo";
         public const string PluginName = "MattMod";
-        public const string PluginVersion = "1.0.0";
+        public const string PluginVersion = "1.0.1";
 
         public static ManualLogSource Log { get; private set; }
         public static string PluginDir { get; private set; }

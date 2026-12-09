@@ -8,13 +8,14 @@ namespace MattMod
 {
     public static class MattNetwork
     {
-        // Custom Photon RaiseEvent codes (safe range 0..199)
-        public const byte EV_MATT_STATE = 171;
-        public const byte EV_MATT_NICE_SHOT = 172;
-        public const byte EV_MATT_SWING_HIT = 173;
-        public const byte EV_PINBALL_ENEMY_HIT = 174;
-        public const byte EV_PINBALL_FRIENDLY_FIRE = 175;
-        public const byte EV_PINBALL_SFX = 176;
+        // Custom Photon RaiseEvent codes (safe range 0..199).
+        // NOTE: 171-174 are used by PoopMod and 181 by LoudMouthMod -- keep clear of those.
+        public const byte EV_MATT_STATE = 191;
+        public const byte EV_MATT_NICE_SHOT = 192;
+        public const byte EV_MATT_SWING_HIT = 193;
+        public const byte EV_PINBALL_ENEMY_HIT = 194;
+        public const byte EV_PINBALL_FRIENDLY_FIRE = 195;
+        public const byte EV_PINBALL_SFX = 196;
 
         public const byte SFX_RICOCHET = 1;
         public const byte SFX_SLAM = 2;
@@ -201,9 +202,10 @@ namespace MattMod
 
         private static void HandleMattState(object[] data)
         {
-            if (data == null || data.Length < 2) return;
+            // Defensive: ignore payloads that aren't ours (e.g. another mod reusing the code).
+            if (data == null || data.Length < 2 || !(data[1] is byte)) return;
             int viewId = Convert.ToInt32(data[0]);
-            var state = (MattAnimState)Convert.ToByte(data[1]);
+            var state = (MattAnimState)(byte)data[1];
             var matt = FindMatt(viewId);
             if (matt != null)
                 matt.ApplySyncedVisualState(state);

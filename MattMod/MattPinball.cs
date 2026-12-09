@@ -430,9 +430,7 @@ namespace MattMod
                     foreach (var other in players)
                     {
                         if (other == null || other == _player || other.isDisabled) continue;
-                        Vector3 otherPos = other.isTumbling && other.tumble != null && other.tumble.rb != null
-                            ? other.tumble.rb.position
-                            : other.playerTransform.position + Vector3.up * 0.7f;
+                        Vector3 otherPos = GetPlayerCenter(other);
 
                         if ((otherPos - pos).sqrMagnitude <= 1.25f * 1.25f)
                         {
@@ -441,6 +439,15 @@ namespace MattMod
                     }
                 }
             }
+        }
+
+        // Null-safe world position for another player (remote avatars may lack playerTransform / tumble.rb).
+        private static Vector3 GetPlayerCenter(PlayerAvatar p)
+        {
+            if (p.isTumbling && p.tumble != null && p.tumble.rb != null)
+                return p.tumble.rb.position;
+            Transform t = p.playerTransform != null ? p.playerTransform : p.transform;
+            return t.position + Vector3.up * 0.7f;
         }
 
         private bool TryDamageFromCollider(Collider col, Vector3 hitPos, float speed)
@@ -522,7 +529,7 @@ namespace MattMod
             int ffDmg = Mathf.Clamp(Mathf.RoundToInt(baseDmg * MattConfig.FriendlyFireMultiplier.Value), 1, MattConfig.MaxImpactDamage.Value);
             if (ffDmg <= 0) return false;
 
-            Vector3 hitDir = vel.sqrMagnitude > 0.1f ? vel.normalized : (victim.playerTransform.position - transform.position).normalized;
+            Vector3 hitDir = vel.sqrMagnitude > 0.1f ? vel.normalized : (GetPlayerCenter(victim) - transform.position).normalized;
             int myViewId = _player != null && _player.photonView != null ? _player.photonView.ViewID : 0;
 
             Plugin.Log.LogInfo($"[MattPinball] FRIENDLY FIRE! Slammed '{victim.playerName}' at {speed:F1} m/s -> {ffDmg} exponential dmg!");
