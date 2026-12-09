@@ -1,5 +1,5 @@
 # R.E.P.O. mods
-Source for my BepInEx mods for R.E.P.O., one folder per mod: ClapperMod, CondomMod, CowMod, CursedPhoneMod, MattMod, PoopMod, SpiderJumpscare, WhoopeeCushions, WilsonMod, YeahOkay.
+Source for my BepInEx mods for R.E.P.O., one folder per mod: ClapperMod, CondomMod, CowMod, CursedPhoneMod, LoudMouthMod, MattMod, PoopMod, SpiderJumpscare, WhoopeeCushions, WilsonMod, YeahOkay.
 
 Made with the assistance of AI.
 

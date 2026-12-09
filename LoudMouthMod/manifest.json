@@ -1,0 +1,9 @@
+{
+  "name": "LoudMouth",
+  "version_number": "1.0.0",
+  "website_url": "https://github.com/Arisaya1/REPO-mods/tree/main/LoudMouthMod",
+  "description": "Be too loud on your microphone and you blow out: a fart sound plays, oil sprays across the floor for 20 seconds, and every nearby enemy comes to investigate.",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2305"
+  ]
+}
