@@ -1,0 +1,7 @@
+{
+  "name": "CursedPhone",
+  "version_number": "1.0.0",
+  "website_url": "https://github.com/Arisaya1/REPO-mods/tree/main/CursedPhoneMod",
+  "description": "The phone valuable is worth $30,000, extremely fragile, and while you hold it, it blasts a looping sound with echo and every enemy on the map comes for you.",
+  "dependencies": ["BepInEx-BepInExPack-5.4.2305"]
+}

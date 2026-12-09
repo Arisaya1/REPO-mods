@@ -1,0 +1,47 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>9.0</LangVersion>
+    <Nullable>disable</Nullable>
+    <AssemblyName>MattMod</AssemblyName>
+    <Authors>MattMod</Authors>
+    <PluginName>MattMod</PluginName>
+    <EnableGameReferences>true</EnableGameReferences>
+    <EnableUnityReferences>true</EnableUnityReferences>
+    <CopyFilesToPluginOutputDirectoryOnBuild>true</CopyFilesToPluginOutputDirectoryOnBuild>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <RestoreAdditionalProjectSources>
+      https://api.nuget.org/v3/index.json;
+      https://nuget.bepinex.dev/v3/index.json;
+      https://nuget.windows10ce.com/nuget/v3/index.json
+    </RestoreAdditionalProjectSources>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="BepInEx.Core" Version="5.*" ExcludeAssets="runtime" />
+    <PackageReference Include="BepInEx.Analyzers" Version="1.*" PrivateAssets="all" />
+    <PackageReference Include="BepInEx.AssemblyPublicizer.MSBuild" Version="0.4.1" PrivateAssets="all" IncludeAssets="build" />
+    <PackageReference Include="Linkoid.Repo.Plugin.Build" Version="0.2.2" PrivateAssets="all" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Publicize Include="Assembly-CSharp" />
+    <Reference Include="PhotonRealtime" Private="false" />
+    <Reference Include="PhotonUnityNetworking" Private="false" />
+    <Reference Include="Photon3Unity3D" Private="false" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="nice_shot.ogg" CopyToOutputDirectory="PreserveNewest" CopyToPluginOutputDirectory="Always" />
+    <Content Include="matt_head.obj" CopyToOutputDirectory="PreserveNewest" CopyToPluginOutputDirectory="Always" />
+    <Content Include="matt_body.obj" CopyToOutputDirectory="PreserveNewest" CopyToPluginOutputDirectory="Always" />
+    <Content Include="matt_bat.obj" CopyToOutputDirectory="PreserveNewest" CopyToPluginOutputDirectory="Always" />
+    <Content Include="matt_head.png" CopyToOutputDirectory="PreserveNewest" CopyToPluginOutputDirectory="Always" />
+    <Content Include="matt_body.png" CopyToOutputDirectory="PreserveNewest" CopyToPluginOutputDirectory="Always" />
+    <Content Include="matt_bat.png" CopyToOutputDirectory="PreserveNewest" CopyToPluginOutputDirectory="Always" />
+    <None Include="manifest.json" CopyToPluginOutputDirectory="PreserveNewest" />
+    <None Include="README.md" CopyToPluginOutputDirectory="PreserveNewest" />
+    <None Include="icon.png" CopyToPluginOutputDirectory="PreserveNewest" />
+    <None Update="Directory.Repo.props" CopyToPluginOutputDirectory="Never" />
+  </ItemGroup>
+</Project>

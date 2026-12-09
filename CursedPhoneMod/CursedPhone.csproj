@@ -1,0 +1,51 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>9.0</LangVersion>
+    <Nullable>disable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <AssemblyName>CursedPhoneMod</AssemblyName>
+    <RootNamespace>CursedPhoneMod</RootNamespace>
+    <Version>1.0.0</Version>
+    <Authors>CursedPhoneMod</Authors>
+    <PluginName>CursedPhone</PluginName>
+    <StartGameOnRun>false</StartGameOnRun>
+    <EnableGameReferences>true</EnableGameReferences>
+    <EnableUnityReferences>true</EnableUnityReferences>
+    <CopyFilesToPluginOutputDirectoryOnBuild>true</CopyFilesToPluginOutputDirectoryOnBuild>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <GenerateTargetFrameworkAttribute>false</GenerateTargetFrameworkAttribute>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <RestoreAdditionalProjectSources>
+      https://api.nuget.org/v3/index.json;
+      https://nuget.bepinex.dev/v3/index.json;
+      https://nuget.windows10ce.com/nuget/v3/index.json
+    </RestoreAdditionalProjectSources>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="BepInEx.Core" Version="5.*" ExcludeAssets="runtime" />
+    <PackageReference Include="BepInEx.Analyzers" Version="1.*" PrivateAssets="all" />
+    <PackageReference Include="BepInEx.AssemblyPublicizer.MSBuild" Version="0.4.1" PrivateAssets="all" IncludeAssets="build" />
+    <PackageReference Include="Linkoid.Repo.Plugin.Build" Version="0.2.2" PrivateAssets="all" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Publicize Include="Assembly-CSharp" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="PhotonRealtime" Private="false" />
+    <Reference Include="Photon3Unity3D" Private="false" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="manifest.json" CopyToPluginOutputDirectory="PreserveNewest" />
+    <None Include="README.md" CopyToPluginOutputDirectory="PreserveNewest" />
+    <None Include="cb.ogg" CopyToPluginOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>

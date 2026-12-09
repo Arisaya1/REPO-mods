@@ -1,0 +1,7 @@
+{
+  "name": "PoopMod",
+  "version_number": "1.0.0",
+  "website_url": "https://github.com/Arisaya1/REPO-mods/tree/main/PoopMod",
+  "description": "Press a key to poop gold nuggets worth $5,000 each. Poop too much and you might rupture your internals and leak oil until you find a bandage.",
+  "dependencies": ["BepInEx-BepInExPack-5.4.2305"]
+}

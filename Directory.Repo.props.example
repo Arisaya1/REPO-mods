@@ -1,0 +1,6 @@
+<Project>
+  <PropertyGroup>
+    <GameDirectory>C:\path\to\steamapps\common\REPO\</GameDirectory>
+    <BepInExDirectory>C:\path\to\r2modman\profile\BepInEx</BepInExDirectory>
+  </PropertyGroup>
+</Project>

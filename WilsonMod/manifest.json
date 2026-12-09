@@ -1,0 +1,9 @@
+{
+  "name": "WilsonVolleyball",
+  "version_number": "1.0.0",
+  "website_url": "https://github.com/Arisaya1/REPO-mods/tree/main/WilsonMod",
+  "description": "Adds Wilson the Cast Away volleyball rolling around the map. Walk into him to trip, launch into a tumble, and immediately die and explode on impact while 'I'm sorry Wilson!' echoes in 3D reverb.",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2305"
+  ]
+}
