@@ -1,0 +1,9 @@
+{
+  "name": "Cow",
+  "version_number": "1.0.0",
+  "website_url": "https://github.com/Arisaya1/REPO-Cow",
+  "description": "A cow roams the level and hunts players. Kill it with your friends within 10 minutes, or a swarm of cows hunts everyone down. Source on GitHub. Made with the assistance of AI.",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2305"
+  ]
+}
