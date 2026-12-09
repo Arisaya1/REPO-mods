@@ -1,0 +1,7 @@
+<Project>
+  <PropertyGroup>
+    <!-- Copy to Directory.Repo.props (in each mod folder or this root) and set your own paths. -->
+    <GameDirectory>C:\Program Files (x86)\Steam\steamapps\common\REPO\</GameDirectory>
+    <BepInExDirectory>C:\path\to\your\r2modman\profile\BepInEx</BepInExDirectory>
+  </PropertyGroup>
+</Project>
