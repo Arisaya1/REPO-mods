@@ -1,0 +1,9 @@
+{
+  "name": "SpiderJumpscare",
+  "version_number": "1.0.0",
+  "website_url": "https://github.com/Arisaya1/REPO-SpiderJumpscare",
+  "description": "A giant spider bursts out of nowhere, screams, and chases you. If it touches you, your whole screen is the spider. Source on GitHub. Made with the assistance of AI.",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2305"
+  ]
+}
