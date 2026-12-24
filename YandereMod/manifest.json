@@ -1,0 +1,7 @@
+{
+  "name": "YandereMod",
+  "version_number": "3.0.0",
+  "website_url": "",
+  "description": "Yumi, a host-authoritative horror companion who keeps count of how you treat her.",
+  "dependencies": ["BepInEx-BepInExPack-5.4.2305"]
+}

@@ -1,0 +1,8 @@
+# listener/.venv, Python 3.11 (uv):
+#   uv venv --python 3.11 .venv
+#   uv pip install --python .venv/Scripts/python.exe -r requirements.txt
+onnx-asr==0.13.0
+onnxruntime==1.32.0
+faster-whisper==1.2.1
+sounddevice==0.5.6
+numpy==2.4.6

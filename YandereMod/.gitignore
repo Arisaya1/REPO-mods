@@ -1,0 +1,8 @@
+bin/
+obj/
+listener/.venv/
+listener/model/
+__pycache__/
+
+Directory.Repo.props
+assets/sfx/

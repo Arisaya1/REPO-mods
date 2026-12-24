@@ -1,0 +1,6 @@
+<Project>
+  <PropertyGroup>
+    <GameDirectory>C:\path\to\REPO\</GameDirectory>
+    <BepInExDirectory>C:\path\to\profile\BepInEx</BepInExDirectory>
+  </PropertyGroup>
+</Project>
