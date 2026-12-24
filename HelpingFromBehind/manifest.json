@@ -1,0 +1,7 @@
+{
+  "name": "HelpingFromBehind",
+  "version_number": "1.0.0",
+  "website_url": "https://github.com/Arisaya1/REPO-mods",
+  "description": "A cartoon gag animation while one player heals another. Both players need the mod; the healed player can tap jump to break free.",
+  "dependencies": ["BepInEx-BepInExPack-5.4.2305"]
+}
