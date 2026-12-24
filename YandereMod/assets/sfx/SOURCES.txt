@@ -1,0 +1,69 @@
+SFX cut from YouTube audio for this private local test only. Not for redistribution.
+
+knife_swing.ogg  https://www.youtube.com/watch?v=Fe3z_DbX_nw  "Knife Dagger Swing - Jochi SFX"  (first swing, pitched to 0.85 for the giant blade; 0.48 s)
+knife_hit.ogg  https://www.youtube.com/watch?v=NispMMXtl9c  "Knife Stab-Sound Effect #2 - Classic Sounds"  (single stab; 0.46 s)
+bonk.ogg  https://www.youtube.com/watch?v=IpkjhG7GG2o  "Bonk Sound Effect - The Sound Effects Hub"  (the bonk; 0.39 s)
+cloth_rip.ogg  https://www.youtube.com/watch?v=eCCq1_PYOWQ  "Cloth Ripping SOUND Effect - SOUND Effects Public Domain"  (second rip; 0.58 s)
+splat.ogg  https://www.youtube.com/watch?v=Q5tmeV85t6I  "Blood Splatter Sound Effect - CMBGAMER 2018 TV"  (the splatter; 0.95 s)
+heartbeat_loop.ogg  https://www.youtube.com/watch?v=6OczNQg2G48  "Heartbeat Sound Effect - Free Video Sound Effects HD"  (three heartbeats, seamless loop; 3.02 s)
+chase_music_loop.ogg  https://www.youtube.com/watch?v=zHxQ86H8ixU  "Suspenseful Horror Chase Music - FesliyanStudios Background Music"  (16 bars at 157 BPM, seamless loop; 24.48 s)
+sparkle.ogg  https://www.youtube.com/watch?v=UZcSVrHi3-I  "Magical Twinkle Sound Effect (HD) - SOUNDLAB"  (first twinkle; 1.82 s)
+strike_sting.ogg  https://www.youtube.com/watch?v=qIEfecwYiUA  "Horror/Dramatic Hit then Violin Stinger/Screech - Proxima NT"  (hit plus screech, faded after 2.3 s; 2.30 s)
+
+Non-verbal sounds (Yumi never speaks):
+
+giggle_01.ogg  https://www.youtube.com/watch?v=J33vswDaAIY  "Cute Anime Girl Laughing/Giggling (Many Variations) [Voiced By DarkNightPrincess]"  (14.55-16.40 s)  [1.79 s]
+giggle_02.ogg  https://www.youtube.com/watch?v=J33vswDaAIY  "Cute Anime Girl Laughing/Giggling (Many Variations) [Voiced By DarkNightPrincess]"  (25.40-27.40 s)  [1.98 s]
+giggle_03.ogg  https://www.youtube.com/watch?v=J33vswDaAIY  "Cute Anime Girl Laughing/Giggling (Many Variations) [Voiced By DarkNightPrincess]"  (28.95-30.80 s)  [1.85 s]
+giggle_04.ogg  https://www.youtube.com/watch?v=J33vswDaAIY  "Cute Anime Girl Laughing/Giggling (Many Variations) [Voiced By DarkNightPrincess]"  (18.00-20.05 s)  [2.04 s]
+hum_01.ogg  https://www.youtube.com/watch?v=Kzhm0qb0MOU  "Girl Humming Sound Effect"  (0.35-3.00 s)  [2.65 s]
+hum_02.ogg  https://www.youtube.com/watch?v=Kzhm0qb0MOU  "Girl Humming Sound Effect"  (4.40-7.00 s)  [2.60 s]
+hum_03.ogg  https://www.youtube.com/watch?v=Kzhm0qb0MOU  "Girl Humming Sound Effect"  (7.25-9.80 s)  [2.55 s]
+hum_04.ogg  https://www.youtube.com/watch?v=Kzhm0qb0MOU  "Girl Humming Sound Effect"  (11.45-14.10 s)  [2.58 s]
+gasp_01.ogg  https://www.youtube.com/watch?v=0HJUlbGA11Y  "Little Girl (Loli) Gasp Sound Effect [Voiced By DarkNightPrincess]"  (0.18-0.66 s)  [0.39 s]
+gasp_02.ogg  https://www.youtube.com/watch?v=5NLHw1dqQGg  "Cute Anime Girl Scared Huh Whimper/Gasp Sound Effect [Voiced By DarkNightPrincess]"  (0.05-1.05 s)  [0.94 s]
+gasp_03.ogg  https://www.youtube.com/watch?v=uITTJsYVBH8  "Cute Anime Girl Gasp Sound Effect [Voiced By DarkNightPrincess]"  (0.35-0.62 s)  [0.28 s]
+gasp_04.ogg  https://www.youtube.com/watch?v=uITTJsYVBH8  "Cute Anime Girl Gasp Sound Effect [Voiced By DarkNightPrincess]"  (1.95-2.22 s)  [0.25 s]
+sob_01.ogg  https://www.youtube.com/watch?v=1BPYkCY8fc8  "Crying Little Girl (Loli) Sound Effect [Voiced By DarkNightPrincess]"  (0.30-2.40 s)  [2.07 s]
+sob_02.ogg  https://www.youtube.com/watch?v=1BPYkCY8fc8  "Crying Little Girl (Loli) Sound Effect [Voiced By DarkNightPrincess]"  (2.60-4.65 s)  [2.00 s]
+sob_03.ogg  https://www.youtube.com/watch?v=1BPYkCY8fc8  "Crying Little Girl (Loli) Sound Effect [Voiced By DarkNightPrincess]"  (5.83-8.35 s)  [2.50 s]
+growl_01.ogg  https://www.youtube.com/watch?v=l0igMpGobsM  "Tiger Growl (Woman Version) - Sound Effect"  (0.25-1.60 s)  [1.32 s]
+growl_02.ogg  https://www.youtube.com/watch?v=l0igMpGobsM  "Tiger Growl (Woman Version) - Sound Effect"  (4.90-6.05 s)  [1.09 s]
+growl_03.ogg  https://www.youtube.com/watch?v=u7MHy-QgNF4  "Woman Angry Growl Sound Effect"  (0.00-1.20 s)  [1.20 s]
+scream_laugh_01.ogg  https://www.youtube.com/watch?v=XCgZBe7UGMk  "Yandere Laugh SOUND Effect"  (4.10-8.20 s)  [4.10 s]
+scream_laugh_02.ogg  https://www.youtube.com/watch?v=FwNWiRuyZcs  "Girl Insane Yandere Laughter (Sound Effect)"  (5.98-9.05 s)  [3.01 s]
+scream_laugh_03.ogg  https://www.youtube.com/watch?v=mKUy80y1xN0  "Yandere Laugh Sound Effect!"  (1.20-5.00 s)  [3.80 s]
+scream_laugh_04.ogg  own generated clip hit_laugh_01.ogg (git bf5fbae), laugh only, words cut off  [1.44 s]
+sigh_01.ogg  https://www.youtube.com/watch?v=PHjOTMJnmZ8  "Cute Anime Girl Sigh Sound Effect [Voiced By DarkNightPrincess]"  (0.48-2.00 s)  [1.52 s]
+sigh_02.ogg  https://www.youtube.com/watch?v=XqQ-GC21wPg  "Woman Sigh - Sound Effect HD (No Copyright Sound)"  (4.05-5.12 s)  [1.05 s]
+sigh_03.ogg  https://www.youtube.com/watch?v=o8NYaje-KuQ  "Double Sigh - Sound Effect"  (1.60-2.20 s)  [0.56 s]
+happy_01.ogg  https://www.youtube.com/watch?v=jWVqgcJDy9k  "Cute Girl Voice Reactions Free Sound Effects [Voiced By DarkNightPrincess]"  (13.12-14.30 s)  [1.15 s]
+happy_02.ogg  https://www.youtube.com/watch?v=J33vswDaAIY  "Cute Anime Girl Laughing/Giggling (Many Variations) [Voiced By DarkNightPrincess]"  (2.10-2.65 s)  [0.51 s]
+happy_03.ogg  https://www.youtube.com/watch?v=kZLH-HgezYI  "Shy girl's happy squeal - sound effect"  (0.25-1.16 s)  [0.91 s]
+happy_04.ogg  https://www.youtube.com/watch?v=vE3kU40E96o  "Girl saying mmmm - Sound Effect"  (0.77-2.30 s)  [1.50 s]
+angry_huff_01.ogg  https://www.youtube.com/watch?v=TsY63vyxuIc  "Hmph Sound Effect - Girl With Attitude"  (0.05-0.86 s)  [0.79 s]
+angry_huff_02.ogg  https://www.youtube.com/watch?v=jTedI-vP06o  "Ugh! Annoyed/Angry Tsundere Anime Girl Groan/Grumble [Voiced By DarkNightPrincess]"  (0.18-1.18 s)  [0.77 s]
+angry_huff_03.ogg  https://www.youtube.com/watch?v=Atk3hPR0_XY  "Hmph"  (2.00-2.30 s)  [0.21 s]
+kiss_01.ogg  https://www.youtube.com/watch?v=ZJAz-Y0H_Us  "Kiss Sound Effect"  (0.85-1.14 s)  [0.25 s]
+kiss_02.ogg  https://www.youtube.com/watch?v=ZJAz-Y0H_Us  "Kiss Sound Effect"  (2.22-2.54 s)  [0.24 s]
+kiss_03.ogg  https://www.youtube.com/watch?v=nfn2s00r6QQ  "Little cute kiss - sound effects"  (0.97-1.22 s)  [0.11 s]
+shush_01.ogg  https://www.youtube.com/watch?v=Z-oL_17WfbY  "shhhhhhhhh sound, Shh, Shhh sound effect"  (1.34-2.60 s)  [1.23 s]
+shush_02.ogg  https://www.youtube.com/watch?v=L8B4COJxMcY  "Shhh Sound, Woman"  (4.55-5.36 s)  [0.78 s]
+shush_03.ogg  https://www.youtube.com/watch?v=8q2UUp06Xr0  "SHHH (woman) | SOUND EFFECT | SOUNDEES"  (0.00-2.00 s)  [1.96 s]
+music_box_01.ogg  https://www.youtube.com/watch?v=gMD62lM7yaY  "CREEPY MUSIC BOX SOUND EFFECT"  (0.90-7.60 s)  [6.70 s]
+music_box_02.ogg  https://www.youtube.com/watch?v=gMD62lM7yaY  "CREEPY MUSIC BOX SOUND EFFECT"  (9.60-17.90 s)  [8.30 s]
+music_box_03.ogg  https://www.youtube.com/watch?v=g8QfR1Se2IQ  "Creepy Music Box - Sound Effect (HD)"  (0.00-8.00 s)  [8.00 s]
+tag_01.ogg  https://www.youtube.com/watch?v=Ge2zHoXskC8  "BUBBLE POP SOUND EFFECT - FREE"  (1.80-2.20 s, doubled with a higher copy)  [0.28 s]
+tag_02.ogg  https://www.youtube.com/watch?v=QvghQOO3K-I  "Cute Pop Sound Effects"  (2.62-3.05 s, doubled with a higher copy)  [0.33 s]
+tag_03.ogg  https://www.youtube.com/watch?v=QvghQOO3K-I  "Cute Pop Sound Effects"  (4.95-5.35 s, doubled with a higher copy)  [0.27 s]
+win_01.ogg  https://www.youtube.com/watch?v=jjbkLqjSmb4  "Level Complete Jingle Sound Effect"  (0.74-2.25 s)  [1.44 s]
+win_02.ogg  https://www.youtube.com/watch?v=teUWsONJkk8  "Victory Sound Effect"  (0.15-4.30 s)  [4.13 s]
+win_03.ogg  https://www.youtube.com/watch?v=Oc4Aa0WvVNw  "Victory Sound Effect"  (2.20-4.95 s)  [2.67 s]
+lose_01.ogg  https://www.youtube.com/watch?v=CQeezCdF4mk  "Sad Trombone - Sound Effect (HD)"  (0.36-3.70 s)  [3.31 s]
+lose_02.ogg  https://www.youtube.com/watch?v=-DznUaCr90A  "Game Show Time Up Jingle Sound Effect"  (0.00-3.75 s)  [3.75 s]
+footsteps_skip_01.ogg  https://www.youtube.com/watch?v=mPgGg4MJKKc  "Sound Effects - Footsteps"  (single steps re-timed into a skip)  [1.55 s]
+footsteps_skip_02.ogg  https://www.youtube.com/watch?v=mPgGg4MJKKc  "Sound Effects - Footsteps"  (single steps re-timed into a skip)  [1.38 s]
+footsteps_skip_03.ogg  https://www.youtube.com/watch?v=mPgGg4MJKKc  "Sound Effects - Footsteps"  (single steps re-timed into a skip)  [1.22 s]
+count_beep_01.ogg  synthesised in gen_sfx.py (880 Hz)  [0.16 s]
+count_beep_02.ogg  synthesised in gen_sfx.py (988 Hz)  [0.18 s]
+count_beep_03.ogg  synthesised in gen_sfx.py (1319 Hz, double)  [0.35 s]

@@ -10,7 +10,8 @@ Made with the assistance of AI. Experimental and lightly tested, especially in m
 2. `dotnet build`
 
 ## Sounds
-Not included. Add your own as `assets/sfx/<name>_NN.ogg` (giggle, hum, gasp, sob, growl, ...). Without them she is quiet.
+Included in `assets/sfx/` (sources in `assets/sfx/SOURCES.txt`). Many were taken from YouTube and belong to their
+owners. `tools/voice_ref/` holds the generated voice samples.
 
 ## Mic (optional)
 Copy `listener/` next to the DLL, create a `.venv` there and install `listener/requirements.txt`.
