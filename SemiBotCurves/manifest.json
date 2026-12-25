@@ -1,0 +1,7 @@
+{
+  "name": "SemiBotCurves",
+  "version_number": "1.0.0",
+  "website_url": "",
+  "description": "Adjustable, bouncy chest and rear attachments for Semi-Bots. Everyone who should see them needs the mod.",
+  "dependencies": ["BepInEx-BepInExPack-5.4.2305"]
+}
