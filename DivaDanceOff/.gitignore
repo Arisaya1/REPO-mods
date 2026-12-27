@@ -1,0 +1,6 @@
+bin/
+obj/
+assets/
+previews/
+__pycache__/
+

@@ -1,0 +1,7 @@
+{
+  "name": "DivaDanceOff",
+  "version_number": "1.0.0",
+  "website_url": "https://github.com/Arisaya1/REPO-mods/tree/main/DivaDanceOff",
+  "description": "Two dancer enemies that catch you and make you copy their dance.",
+  "dependencies": ["BepInEx-BepInExPack-5.4.2305"]
+}
