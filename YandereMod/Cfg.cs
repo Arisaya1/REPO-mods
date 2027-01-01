@@ -39,7 +39,7 @@ namespace YandereMod
 
         internal static void Bind(ConfigFile c)
         {
-            SpawnChance = c.Bind("Spawn", "SpawnChance", 1.0f, "Chance per level (0-1) that Yumi shows up. 1.0 for testing.");
+            SpawnChance = c.Bind("Spawn", "SpawnChancePerLevel", 0.2f, "Chance per level (0-1) that Yumi shows up. Ignored while ChibiClub is installed: its shared roll decides.");
             SpawnDelay = c.Bind("Spawn", "SpawnDelay", 6f, "Seconds into a level before she spawns.");
             ModelScale = c.Bind("Spawn", "ModelScale", 1f, "Model scale.");
             ModelYaw = c.Bind("Spawn", "ModelYawOffset", 0f, "Extra model yaw if she walks sideways/backwards.");

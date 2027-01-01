@@ -45,7 +45,15 @@ namespace YandereMod
         internal static void HostRoll()
         {
             if (YumiView.Current != null) return;
-            if (LevelState.Roll(Cfg.SpawnChance.Value, false, "Yumi spawn")) { _wantSpawn = true; _nextTry = Time.time; }
+            int? winner = StalkerLink.Winner();
+            bool hit;
+            if (winner == null) hit = LevelState.Roll(Cfg.SpawnChance.Value, false, "Yumi spawn");
+            else
+            {
+                hit = winner == StalkerLink.Her;
+                Kit.Info($"roll Yumi spawn: ChibiClub shared roll, winner {winner} -> {(hit ? "YES" : "no")}");
+            }
+            if (hit) { _wantSpawn = true; _nextTry = Time.time; }
         }
 
         internal static void Tick()
@@ -67,6 +75,7 @@ namespace YandereMod
         {
             Brain b = Brain;
             if (b != null) { b.TeleportNear(SemiFunc.PlayerAvatarLocal(), 3f, 7f, "F9"); return; }
+            if (StalkerLink.Winner() == StalkerLink.Club) { Kit.Info("F9 refused: ChibiClub won this level's stalker roll"); return; }
             _wantSpawn = false;
             if (!TrySpawn(SemiFunc.PlayerAvatarLocal())) { _wantSpawn = true; _nextTry = Time.time + 1f; }
         }

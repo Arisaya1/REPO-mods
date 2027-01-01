@@ -22,7 +22,7 @@ Microphone: the one picked in R.E.P.O.'s audio settings. `mic.txt` or `--device`
 
 NVIDIA publishes Parakeet as `.nemo` only; the ONNX export is by the author of onnx-asr.
 
-## Scripted lines
+## Tests
 
-`tools/gen_kokoro.py` renders the script in `tools/voice_lines.py` into `assets/voice` with Kokoro and checks each clip with speech-to-text
-(`tools/kokoro_check.txt`). `hit_laugh_*` are the older Ming recordings.
+`test_listen.py` also feeds voice clips from `../assets/voice` through speech recognition. Those clips and the speech
+models are not part of the source, so those checks fail without your own local copies. The mod does not load voice clips.
