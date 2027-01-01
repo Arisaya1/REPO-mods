@@ -1,6 +1,6 @@
 # DivaDanceOff
 
-[Source](https://github.com/Arisaya1/REPO-mods/tree/main/DivaDanceOff). Made with AI assistance. Built and checked outside the game; in-game testing pending.
+[Source](https://github.com/Arisaya1/REPO-mods/tree/main/DivaDanceOff). Made with AI assistance. This is a source-only update with the 2×2 grid and restored hit timing. The complete playable package, including its original dance audio, is not published.
 
 Two dancer enemies, **Miku** and **Teto**, roam the level. If one sees you she walks straight at you, traps you and makes you copy her dance. Until real models and emotes are added (see `ASSETS.md`), both use built-in placeholders.
 
@@ -13,7 +13,7 @@ Supply your own converted models and emotes in `assets/` using the formats in `A
 - She only finds you by line of sight: walls and doors block it, and she doesn't see behind her unless you are very close. Break sight for a few seconds and she loses you.
 - She cannot be killed or stunned.
 - When she reaches you, movement, aim and grabbing are locked for the dance-off.
-- Three rounds (10 s, 5 s, 3 s to pick). She dances; pick the same emote from the 5x5 grid. Your character then does what you picked, seen from third person.
+- Three rounds (10 s, 5 s, 3 s to pick). She dances; pick the same emote from the 2x2 grid. Your character then does what you picked, seen from third person.
 - Three right: you are released, she walks off and ignores you for 3 minutes.
 - Wrong or too slow: she kills you, dances over the body and walks off.
 - **Rivals** (both in the level): both come to the trapped player and dance different emotes side by side. The prompt names one ("Copy TETO"). If you get it wrong, the *other* one does the kill.

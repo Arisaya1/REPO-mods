@@ -83,7 +83,7 @@ namespace DivaDanceOff
             internal EmoteClip Clip;
             internal ProceduralEmotes.Def Proc;
             internal AudioClip Sound;
-            internal Texture2D Sheet;
+            internal Texture2D Sheet, Icon;
             internal int Cols = 1, Rows = 1, SheetFrames = 1;
             internal float SheetFps = 10f;
         }
@@ -135,6 +135,7 @@ namespace DivaDanceOff
                     string stemPath = path.Substring(0, path.Length - ".json".Length);
                     e.Sound = ViewFiles.Wav(stemPath + ".wav");
                     e.Sheet = ViewFiles.Png(stemPath + ".png");
+                    e.Icon = ViewFiles.Png(stemPath + ".thumb.png");
                     if (e.Sheet != null)
                     {
                         e.Sheet.wrapMode = TextureWrapMode.Clamp;
@@ -208,6 +209,8 @@ namespace DivaDanceOff
         }
 
         /// <summary>The user's preview sprite sheet for an emote, if there is one.</summary>
+        internal static Texture2D Icon(int id) => Valid(id) ? Emotes[id].Icon : null;
+
         internal static bool Sheet(int id, float time, out Texture tex, out Rect uv)
         {
             tex = null;

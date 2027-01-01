@@ -1,0 +1,6 @@
+bin/
+obj/
+previews/
+Directory.Repo.props
+*.user
+.vs/

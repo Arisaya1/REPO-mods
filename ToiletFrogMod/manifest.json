@@ -1,0 +1,9 @@
+{
+  "name": "ToiletFrogMod",
+  "version_number": "1.0.0",
+  "website_url": "https://github.com/Arisaya1/REPO-mods/tree/main/ToiletFrogMod",
+  "description": "A heavy $20,200 valuable: a toilet with a frog in it. One player crawls with it, two carry it.",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2305"
+  ]
+}

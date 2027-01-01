@@ -1,0 +1,9 @@
+{
+  "name": "ChaosMod",
+  "version_number": "1.0.0",
+  "website_url": "https://github.com/Arisaya1/REPO-mods/tree/main/ChaosMod",
+  "description": "Rare chaos levels (1 in 50 by default): a red banner and Beethoven's 5th from mid-map. Supported companion mods go wild. Spawns nothing on its own.",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2305"
+  ]
+}

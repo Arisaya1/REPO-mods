@@ -1,0 +1,7 @@
+<Project>
+  <PropertyGroup>
+    <!-- Copy to Directory.Repo.props and set your own paths. -->
+    <GameDirectory>PATH\TO\steamapps\common\REPO\</GameDirectory>
+    <BepInExDirectory>PATH\TO\r2modman\profile\BepInEx</BepInExDirectory>
+  </PropertyGroup>
+</Project>

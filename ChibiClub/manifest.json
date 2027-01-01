@@ -1,0 +1,9 @@
+{
+  "name": "ChibiClub",
+  "version_number": "1.0.0",
+  "website_url": "https://github.com/Arisaya1/REPO-mods/tree/main/ChibiClub",
+  "description": "Helpful little chibi creatures, and one girl who does not like sharing them.",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2305"
+  ]
+}

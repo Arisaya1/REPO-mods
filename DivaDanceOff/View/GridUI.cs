@@ -5,12 +5,12 @@ using UnityEngine;
 namespace DivaDanceOff
 {
     /// <summary>
-    /// The local picker's 5x5 emote grid, on the right so the dancer in front stays visible. Frees the mouse with
+    /// The local picker's 2x2 emote grid, on the right so the dancer in front stays visible. Frees the mouse with
     /// the game's timed overrides, animates the hovered preview, and reports the id (or -1 on timeout) once.
     /// </summary>
     public static class GridUI
     {
-        private const int Side = 5, Cells = Side * Side;
+        private const int Side = 2, Cells = Side * Side;
         private const float ClickGuard = 0.25f;
 
         private static int[] _ids;
@@ -100,7 +100,7 @@ namespace DivaDanceOff
                 _label = new GUIStyle(GUI.skin.label) { alignment = TextAnchor.LowerCenter, fontStyle = FontStyle.Bold, clipping = TextClipping.Clip };
             }
 
-            float cell = Mathf.Floor(Mathf.Min(Screen.height * 0.76f / Side, Screen.width * 0.44f / Side));
+            float cell = Mathf.Floor(Mathf.Min(Screen.height * 0.25f, Screen.width * 0.16f));
             float size = cell * Side;
             float header = cell * 0.75f;
             float x0 = Screen.width - size - cell * 0.25f;
@@ -138,7 +138,9 @@ namespace DivaDanceOff
                 float pic = r.height * 0.84f;
                 var p = new Rect(r.x + (r.width - pic) * 0.5f, r.y + 1f, pic, pic);
                 float t = hot ? Time.time - _hoverStart : EmoteLibrary.Length(_ids[i]) * 0.3f;
-                if (EmoteLibrary.Sheet(_ids[i], t, out Texture sheet, out Rect uv)) GUI.DrawTextureWithTexCoords(p, sheet, uv);
+                Texture2D icon = i == _hover ? null : EmoteLibrary.Icon(_ids[i]);
+                if (icon != null) GUI.DrawTexture(p, icon, ScaleMode.ScaleToFit, true);
+                else if (EmoteLibrary.Sheet(_ids[i], t, out Texture sheet, out Rect uv)) GUI.DrawTextureWithTexCoords(p, sheet, uv);
                 else if (Thumbs[i] != null) GUI.DrawTexture(p, Thumbs[i], ScaleMode.ScaleToFit, true);
                 GUI.Label(new Rect(r.x, r.y, r.width, r.height - 1f), EmoteLibrary.Name(_ids[i]), _label);
             }

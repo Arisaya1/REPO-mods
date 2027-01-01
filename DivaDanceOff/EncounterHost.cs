@@ -12,7 +12,7 @@ namespace DivaDanceOff
     {
         private enum Stage { None, Gather, Round, Mimic, KillWait, Aftermath }
         private const float NetGrace = 1.5f, KillSeconds = 2.8f, AftermathSeconds = 6f;
-        private const int Rounds = 3, GridSize = 25;
+        private const int Rounds = 3, GridSize = 4;
 
         private static Stage _stage;
         private static int _id = System.Environment.TickCount & 0xFFFFFF, _actor, _round, _pick, _correct;
@@ -198,7 +198,7 @@ namespace DivaDanceOff
             NetEvents.Broadcast(Net.Round, _id, _actor, round, lead, seconds, dance[0], dance[1], (int)_asked.who, BuildGrid(n, dance));
         }
 
-        /// <summary>25 emote ids, shuffled, containing every emote being danced.</summary>
+        /// <summary>GridSize emote ids, shuffled, containing every emote being danced.</summary>
         private static int[] BuildGrid(int count, int[] dance)
         {
             var grid = new List<int>(GridSize);
@@ -211,7 +211,7 @@ namespace DivaDanceOff
             Shuffle(pool);
             foreach (int i in pool)
                 if (grid.Count < GridSize) grid.Add(i);
-            while (grid.Count < GridSize) grid.Add(Random.Range(0, count));   // fewer than 25 emotes: repeats
+            while (grid.Count < GridSize) grid.Add(Random.Range(0, count));   // too few emotes: repeats
             Shuffle(grid);
             return grid.ToArray();
         }
