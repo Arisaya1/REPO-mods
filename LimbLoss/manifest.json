@@ -1,0 +1,9 @@
+{
+  "name": "LimbLoss",
+  "version_number": "1.0.0",
+  "website_url": "https://github.com/Arisaya1/REPO-mods/tree/main/LimbLoss",
+  "description": "Getting hurt can knock a semibot's arm, leg or torso off. Pick it up and press E to put it back.",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2305"
+  ]
+}

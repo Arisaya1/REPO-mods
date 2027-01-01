@@ -1,7 +1,9 @@
 {
   "name": "SemiBotCurves",
   "version_number": "1.0.0",
-  "website_url": "",
-  "description": "Adjustable, bouncy chest and rear attachments for Semi-Bots. Everyone who should see them needs the mod.",
-  "dependencies": ["BepInEx-BepInExPack-5.4.2305"]
+  "website_url": "https://github.com/Arisaya1/REPO-mods/tree/main/SemiBotCurves",
+  "description": "EARLY BUILD, looks rough. Cosmetic chest/rear attachments for Semi-Bots with F6 sliders and jiggle. No pause-menu preview. Everyone who should see them needs the mod.",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2305"
+  ]
 }

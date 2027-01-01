@@ -26,9 +26,16 @@
     </RestoreAdditionalProjectSources>
   </PropertyGroup>
 
+  <PropertyGroup Condition="'$(Configuration)' == 'Release'">
+    <!-- keep local paths out of the shipped DLL -->
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+    <PathMap>$(MSBuildProjectDirectory)=/src</PathMap>
+  </PropertyGroup>
+
   <ItemGroup>
-    <PackageReference Include="BepInEx.Core" Version="5.*" ExcludeAssets="runtime" />
-    <PackageReference Include="BepInEx.Analyzers" Version="1.*" PrivateAssets="all" />
+    <PackageReference Include="BepInEx.Core" Version="5.4.21" ExcludeAssets="runtime" />
+    <PackageReference Include="BepInEx.Analyzers" Version="1.0.8" PrivateAssets="all" />
     <PackageReference Include="BepInEx.AssemblyPublicizer.MSBuild" Version="0.4.1" PrivateAssets="all" IncludeAssets="build" />
     <PackageReference Include="Linkoid.Repo.Plugin.Build" Version="0.2.2" PrivateAssets="all" />
   </ItemGroup>
@@ -47,7 +54,7 @@
   <ItemGroup>
     <None Include="manifest.json" CopyToPluginOutputDirectory="PreserveNewest" />
     <None Include="README.md" CopyToPluginOutputDirectory="PreserveNewest" />
-    <None Update="Directory.Repo.props;.gitignore">
+    <None Update="Directory.Repo.props;Directory.Repo.props.example;.gitignore;icon.png;tools\make_icon.py">
       <CopyToPluginOutputDirectory>Never</CopyToPluginOutputDirectory>
     </None>
   </ItemGroup>

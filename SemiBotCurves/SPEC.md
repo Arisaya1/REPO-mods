@@ -123,7 +123,7 @@ Register one `NetEvents` handler with `anyTime: true`. Payload:
 
 ## Verification / done
 
-- Blender script completes using `D:\SteamLibrary\steamapps\common\Blender\blender.exe`; four groups exist with UVs, normals and valid triangle counts.
+- Blender script completes using `<blender.exe>`; four groups exist with UVs, normals and valid triangle counts.
 - Main agent visually inspects front/back/side previews and fixes ugliness or orientation before delivery.
 - Scratch spring checks: zero-input stays at rest; finite impulses produce nonzero motion at low firmness; springs settle under every firmness setting; teleports/NaNs do not explode; extents stay bounded.
 - `dotnet build` compiles against the installed game and deploys to the exact target profile. Main agent reviews all changes and reruns this build.
